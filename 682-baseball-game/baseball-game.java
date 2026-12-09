@@ -9,15 +9,14 @@ class Solution {
             if(number.equals("+")){
                 int val1 = st.pop();
                 int val2 = st.pop();
-                int sumval = val1 + val2;
+                int newsum = val1 + val2;
                 st.push(val2);
                 st.push(val1);
-                st.push(sumval);
-
+                st.push(newsum);
             }else if(number.equals("C")){
                 st.pop();
             }else if(number.equals("D")){
-                st.push(st.peek()*2);
+                st.push(st.peek() * 2);
             }else{
                 st.push(Integer.parseInt(number));
             }
