@@ -8,18 +8,13 @@ class Solution {
             if(ch == '(' || ch == '[' || ch == '{'){
                 st.push(ch);
             }else{
-                if(st.isEmpty()){
-                    return false;
-                }
+                if(st.isEmpty()) return false;
 
-                if(ch == ')' && st.peek() == '(' ||
-                   ch == '}' && st.peek() == '{' ||
-                   ch == ']' && st.peek() == '[' ){
-                        st.pop();
-                }
-                else{
-                    return false;
-                }
+                if(ch == ')' && st.peek() != '(') return false;
+                if(ch == ']' && st.peek() != '[') return false;
+                if(ch == '}' && st.peek() != '{') return false;
+
+                st.pop();
             }
         }
         return st.isEmpty();
