@@ -1,6 +1,6 @@
 class MyQueue {
-    Stack<Integer> st1 = new Stack<>(); 
-    Stack<Integer> st2 = new Stack<>(); 
+    Stack<Integer> st1 = new Stack<>();
+    Stack<Integer> st2 = new Stack<>();
 
     public MyQueue() {
         
@@ -11,8 +11,8 @@ class MyQueue {
             st2.push(st1.pop());
         }
 
-        st1.push(x);
-        
+        st2.push(x);
+
         while(!st2.isEmpty()){
             st1.push(st2.pop());
         }
