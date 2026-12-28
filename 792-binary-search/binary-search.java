@@ -2,7 +2,7 @@ class Solution {
     public int search(int[] nums, int target) {
         int left = 0;
         int right = nums.length - 1;
-        int mid = 0;
+        int mid;
 
         while(left <= right){
             mid = (left + right)/2;
